@@ -1,0 +1,133 @@
+<!--Declaration + language -->
+<!DOCTYPE html>
+<html lang="en"> <!--Page language-->
+
+<!--Header section-->
+<head>
+    <meta charset="UTF-8">
+    <title id="pageTitle">Career Goals</title>  <!--Page title-->
+    <link rel="stylesheet" href="style.css"> <!-- link to style sheet-->
+    <link rel="icon" href="/content/favicon.ico"> <!-- Link to favicon -->
+</head>
+<!--Header-->
+
+
+<!--Body-->
+<body>
+    <header>
+        <hr> <!--enclose nav links in lines-->
+        <nav> <!-- Nav bar with links to other pages -->
+            <span><a href="resume.html">[Resume]</a></span>
+            <span><a href="cover-letter.html">[Cover Letter]</a></span>
+            <span><a href="career-goals.html">[Career Goals]</a></span>
+        </nav>
+        <hr> <!--enclose nav links in lines-->
+    </header>
+    <main>
+        <section id="goals">
+            <article> <!-- Text taken from my WGU GOM5 Orientation submission-->
+                <p>
+                    I currently work for a Cloud Compute technology company (<strong>Akamai Technologies</strong>) and seek a better understanding of core computer and technology fundamentals. Through this program, I aim to become more proficient and confident in working with advanced systems and architecture, including databases and AI.
+                </p>
+                <p>
+                    This knowledge will aid me in my current role as my employer adopts more of these complex technologies, allowing me to better meet the needs of the organization and our large, strategic enterprise customers at a technical level. Lastly, a bachelor-level degree is a requirement for many other companies in the industry at my level. Completing this program would give me additional job security and allow me to apply for jobs that require second-level degrees, which I am currently ineligible for.
+                </p>
+                <p>
+                    Success in this program will come with a heavy time commitment. To meet this need, I have constructed a <mark>simple schedule</mark> that I can adhere to (<em>see image below</em>), including my work schedule and scheduled time for studying/coursework and much-needed rest.
+                </p>
+                <br>
+                <img style="max-width: 450px; max-height: 375px" src="content/weekly_schedule.png"> <!--Original size 1468 × 1194-->
+            </article>
+        </section>
+        <hr>
+        <section id="content">
+            <h2>Audio & Video Content</h2> <!-- Added "controls" to make them interactive.-->
+            <p>Here is an audio clip of me saying my name:</p>
+            <audio style="margin-left: 50px" controls src="content/D276-audio-clip.mp3">Audio Clip </audio> 
+            <br>
+            <p>Here is a video of my drawing in the Preview app on my mac:</p>
+            <video style="margin-left: 50px; max-width: 450px; max-height: 375px" controls src="content/hello_movie.mov"> Movie </video>
+        </section>
+    </main>
+    <hr>
+    <br>
+    <footer>
+        <section id="contactMe"> <!--Contact Form -->
+            <form action="https://wp.zybooks.com/form-viewer.php" method="post">
+                <table border="6">  
+                    <caption>
+                        <H2>Contact Me!</H2>
+                    
+                        <p>Submit your contact info in the form below and I'll contact reach out as soon as possible.</p>
+                    </caption> 
+                    <!--
+                    I put it in a table because it looked ugly on its own. I can change and resubmit if needed!
+                    Also, I noticed that td isn't self-closing but a closure can be 
+                    omitted if it's followed by another td or the last in a tr!
+                    Source: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/td#:~:text=The%20start%20tag%20is%20mandatory,data%20in%20its%20parent%20element.&text=A%20element.,-Implicit%20ARIA%20role
+                    -->
+                        <th colspan="3">Contact Info</th>
+                        <tr>
+                            <td><label for="firstName"> First Name </label></td>
+                            <td><input type="text" id="firstName" name="firstName"></td>
+                        </tr>
+                        <tr>
+                            <td><label for="lastName"> Last Name</label></td>
+                            <td><input  type="text" id="lastName" name="lastName"></td>
+                        </tr>
+                        <tr>    
+                            <td><label for="company"> Company Name</label></td>
+                            <td><input type="text" id="company" name="company"></td>
+                        </tr>
+                        <tr>    
+                            <td><label for="emailAddress"> Email Address</label></td> <!--(type=email)-->
+                            <td><input type="email" id="emailAddress" name="emailAddress"></td>
+                        </tr>
+                        <tr>    
+                            <td><label for="phonenumber"> Phone Number</label></td> <!--(type=tel)-->
+                            <td><input type="tel" id="phonenumber" name="phonenumber"></td>
+                        </tr>
+                        <tr>    
+                            <td><label for="message"> Message</label></td> <!--(text area)-->
+                            <td><textarea id="message" name="message"></textarea></td>
+                        </tr>
+                        <tr>
+                            <td><label for="availability">Best Contact Time</label></td>
+                            <td>
+                                <label for="am"><input type="radio" id="am" name="timePref" value="a.m.">A.M.</label>
+                                <label for="pm"><input type="radio" id="pm" name="timePref" value="p.m.">P.M.</label>
+                                <label for="any"><input type="radio" id="any" name="timePref" value="any">Any</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="commPref">Communication Preference</label>
+                            <td>
+                                <select id="commPref" name="commPref">
+                                    <option value="phone">Phone</option>
+                                    <option value="email">Email</option>
+                                    <option value="text">Text</option>
+                                </select>
+                            </td>
+                        </tr>
+                </table>
+                <br>
+                <input type="submit" value="Submit">
+            </form>
+            <p></p>
+        </section>
+    </footer>
+    <br>
+    <hr>
+
+    <div id="today_str" style="color: green;">
+        <span><p>Today's Date:</p></span>
+    </div> <!-- Show the date from the script-->
+    <!--Script for date-->
+    <script>
+        const today_obj = new Date(); // Get today's date
+        const today_str = today_obj.toDateString(); // Make more readable
+        document.getElementById("today_str").textContent = "Today's Date: " + today_str;
+        console.log('One of my favorite songs is "Living in the sunlight" by Tiny Tim.');
+    </script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!--Declaration + language -->
+<!DOCTYPE html>
+<html lang="en"> <!--Page language-->
+
+<!--Header section-->
+<head>
+    <meta charset="UTF-8">
+    <title id="pageTitle">Cover Letter</title>  <!--Page title-->
+    <link rel="stylesheet" href="style.css"> <!-- link to style sheet-->
+    <link rel="icon" href="/content/favicon.ico"> <!-- Link to favicon -->
+</head>
+
+<!--Body-->
+<body id="cover-letter">
+    <header><!--Header-->
+        <hr> <!--enclose nav links in lines-->
+        <nav> <!-- Nav bar with links to other pages -->
+            <span><a href="resume.html">[Resume]</a></span>
+            <span><a href="cover-letter.html">[Cover Letter]</a></span>
+            <span><a href="career-goals.html">[Career Goals]</a></span>
+        </nav>
+        <hr> <!--enclose nav links in lines-->
+    </header>
+
+    <main>
+        <section>
+            <article>
+                <p>
+                    Hello, my name is Evin. I currently work as a Compute Support Lead at <strong>Akamai Technologies Inc.</strong> where I resolve high-priority customer escalations and collaborate with our Leadership Team to manage the Compute Customer Support team. My role also includes using data to identify pain-points for our customers and support team to optimize workflows, develop internal tooling and provide a <mark>world class support experience</mark>.
+                </p> 
+                <p>
+                    I <em>strive</em> to improve myself and my team through diligence, collaboration, and empathy. This company looks like the seem like the perfect fit for my skills where I can make a positive impact on the team and customer base.
+                </p>
+            </article>
+        </section>
+    </main>
+    <hr>
+    <br>
+
+    <footer>
+    </footer>
+    <br>
+    <hr>
+
+    <div id="today_str" style="color: green;">
+        <span><p>Today's Date:</p></span>
+    </div> <!-- Show the date from the script-->
+    <!--Script for date-->
+    <script>
+        const today_obj = new Date(); // Get today's date
+        const today_str = today_obj.toDateString(); // Make more readable
+        document.getElementById("today_str").textContent = "Today's Date: " + today_str;
+        console.log('One of my favorite songs is "Living in the sunlight" by Tiny Tim.');
+    </script>
+</body>

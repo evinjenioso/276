@@ -1,0 +1,53 @@
+/* comment_block */
+
+
+/* element selector and background color*/
+body {
+    background-color: rgb(202, 226, 234); /* Page background color */
+  }
+div {
+    color: green; /* make text green  */
+  }
+  
+/* pseudo-class selector*/
+a:hover {
+    background-color: rgb(153, 0, 255); /* make links purple when hovering over them*/
+  }
+
+/* list-style properties*/
+ul.a {
+    list-style-type: circle; /* used in resume lists*/
+} 
+
+/* id selector*/
+#commPref { /* this is in the form in the career-goals.html*/
+  color: red; 
+}
+
+/* class selector -- does the below count or does it have to apply to all .job classes, rather than h3.job items in the body?*/
+/* descendant selector*/
+/* margin, padding, border*/
+body h3.job { /* highlights the job titles on resume only -- I added a class to isolate them so it wouldn't affect h3's on my other sheets*/
+  background-color: burlywood;
+  margin-right: 900px;
+  border: 8px;
+  border-style: ridge;
+  border-color: rgb(238, 234, 229);
+  padding: 5px;
+}
+
+/* universal selector*/
+#cover-letter {
+  font-family: 'Courier New', Courier, monospace;
+}
+/* typography (font, color, font-style)*/
+caption {
+  font-family: 'Times New Roman', Times, serif; /* pinned all caption sections to these settings*/
+  font-style: oblique;
+  color: rgb(47, 89, 255);
+  text-shadow: 2px 0px white;
+}
+
+td:hover {
+  background-color: rgb(183, 177, 177); /*hovering over non header cells will change bakground color to grey*/
+}

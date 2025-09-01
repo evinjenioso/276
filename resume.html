@@ -1,0 +1,162 @@
+<!-- Declaration + language -->
+<!DOCTYPE html>
+<html lang="en"> <!--Page language-->
+
+<!--Header section-->
+<head>
+    <meta charset="UTF-8">
+    <title id="pageTitle">Evin's Resume</title>  <!--Page title-->
+    <link rel="stylesheet" href="style.css"> <!-- link to style sheet-->
+    <link rel="icon" href="/content/favicon.ico"> <!-- Link to favicon -->
+</head>
+
+<!-- Body -->
+<body> 
+    <!--Header-->
+    <header>
+        <hr> <!--enclose nav links in lines-->
+        <nav> <!-- Nav bar with links to other pages -->
+            <span><a href="resume.html">[Resume]</a></span>
+            <span><a href="cover-letter.html">[Cover Letter]</a></span>
+            <span><a href="career-goals.html">[Career Goals]</a></span>
+        </nav>
+        <hr> <!--enclose nav links in lines-->
+    </header>
+    <hr> <!-- Line to separate section -->
+    <main> <!--Meat of the resume-->
+        <article>
+            <h1>Summary</h1> <!-- Buzzwords and embelishments :D -->
+                <p>
+                    I have a <em>passion</em> for leadership, optimizing workflows and  creating cohesive teams that drive growth, productivity and  <strong>provide world-class support</strong> for customers. <br>
+                    My technical knowledge includes over 5 years of hands on experience with Linux, networking, programming and cloud computing environments.
+                </p>
+        </article>
+        <section>
+        <h2>Experience</h2>
+        <!-- Akamai Lead -->
+            <H3 class="job">Customer Support Lead - Akamai Technologies Inc. </H3>
+            <p style="text-indent: 25px">
+                <strong >March 2022 - Present</strong>
+            </p>
+            <ul class="a">
+                <li>
+                    Directly managed an international customer support team of direct reports in a remote environment.
+                </li>
+                <li>
+                    created reusable and practical schedule that minimizes coverage gaps to maximize coverage with smaller team size.
+                </li>
+                <li>
+                    Developed framework and training curriculum for growth path into a support leadership role.
+                </li>
+                <li>
+                    Created and led department-wide interactive training for critical incident response and management.
+                </li>
+            </ul>
+
+        <!-- Linode Senior -->
+            <H3 class="job">Senior Support Specialist - Linode, LLC.</H3>
+            <p style="text-indent: 25px">
+                <strong>June 2019 - March 2022</strong>
+            </p>
+            <ul class="a">
+                <li>
+                    Restructured Senior Support role to expand responsibilities and become an integral extension of the Leadership team.
+                </li>
+                <li>
+                    Created structured training and supporting documentation for role competencies, workflows, and critical incident management.
+                </li>
+                <li>
+                    Developed software for monitoring support team coverage using Python.
+                </li>
+                <li>
+                    Developed interactive Slack Bot to notify my team in advance of fluctuations and dips in coverage using Python and Flask.
+                </li>
+                <li>
+                    Numerous smaller contributions to internal codebase for infrastructure and other applications using Python, Bash, ColdFusion, SQL, and Javascript.
+                </li>
+            </ul>
+        <!-- Linode Support -->
+            <H3 class="job">Customer Support Specialist - Linode, LLC.</H3> 
+            <p style="text-indent: 25px">
+                <strong>June 2018 - June 2019</strong>
+            </p>
+            <ul class="a">
+                <li>
+                    Troubleshooting and resolving issues in Linux-based remote environments.
+                </li>
+                <li>
+                    Provided informative, effective, and digestible solutions and resources for customers through an internal ticketing system and real-time phone support.
+                </li>
+                <li>
+                    Contributed to codebase for internal applications used by the support team
+                </li>
+                <li>
+                    Remote incident response and assistance for managed customer services.
+                </li>
+            </ul>
+        </section>
+    <hr> <!-- Line to separate section -->
+        <!--Skills Section-->
+        <section>
+            <h2>Skills</h2>
+            <p><Strong>Technical Skills</Strong>: Linux command line proficiency, linux-based server administration, cloud compute, networking, database administration.</p>
+            <p><strong>Programming Languages</strong>: Python, Bash, ColdFusion and some <em>light</em> Javascript</p>
+            <p><strong>Leadership Skills</strong>: team building, time management, critical incident management, team management, training, strategic planning, priority setting, scheduling.</p>
+        </section>
+            <hr>
+        <!-- Certification Table Section -->
+        <section>
+            <table border="8">
+                <caption><H3>Certifications</H3></caption>
+                <tr>
+                    <th>Certification</th>
+                    <th>Organization</th>
+                    <th>Verification</th>
+                    <th>Description</th>
+                </tr>
+                <tr align="center">
+                    <td>Linux Essentials</td>
+                    <td>Linux Professional Institute</td>
+                    <td><a href="https://cs.lpi.org/caf/Xamman/certification/verify/LPI000398257/5tdzmbzccl">Link</a></td>
+                    <td>Basic Linux System Administration</td>
+                </tr>
+                <tr align="center">
+                    <td>IPv6 Certification</td>
+                    <td>Hurricane Electric</td>
+                    <td><img style="max-width: 177px; max-height: 126px" src="content/he_cert.png"></td> <!-- Original size was massive (1774 × 1260) so I just reduced it to 10% -->
+                    <td>Configuration and validation of <span style="font-weight: bold; color: red;">IPv6</span> network configuration.</td>
+                </tr>
+                <!-- The assignment said 4col,3rows -- not sure if that includes a header row or not. 
+                 If this it means 1 header row and 3 data rows, i'll uncomment the tr block below. 
+                <tr align="center">
+                    <td>Evin's Cert of Awesomeness</td>
+                    <td>Evin's Emporium, Inc. </td>
+                    <td>N/A</td>
+                    <td>Frontend scripting</td>
+                </tr>
+                -->
+            </table>
+        </section>
+    </main>
+    <hr>
+    <footer id="footer"> <!--footer-->
+            <h2><span style="font: bolder;">Contact Info</span></h2>
+            <div>
+                <ul class="a">
+                    <li><p>Email: evinjenioso@gmail.com</p></li>
+                    <li><p>Phone: 555-555-5555</p></li>
+                    <li><p>Preferred Protocol: <a href="https://en.wikipedia.org/wiki/IP_over_Avian_Carriers">IPoAC</a></p></li>
+                </ul>
+            <div id="today_str" style="color: green;">
+                <span><p>Today's Date:</p></span>
+            </div> <!-- Show the date from the script-->
+    </footer>
+    <!--Script for date-->
+    <script>
+        const today_obj = new Date(); // Get today's date
+        const today_str = today_obj.toDateString(); // Make more readable
+        document.getElementById("today_str").textContent = "Today's Date: " + today_str;
+        console.log('One of my favorite songs is "Living in the sunlight" by Tiny Tim.');
+    </script>
+</body>
+</html>
